@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797584853343,
+  "lastUpdate": 1797670424062,
   "repoUrl": "https://github.com/genroc/genroc",
   "entries": {
     "genroc throughput": [
@@ -57184,6 +57184,76 @@ window.BENCHMARK_DATA = {
             "value": 345,
             "unit": "inst/s",
             "extra": "AMD EPYC 7763 64-Core Processor · 4 cores · 16GB · linux x64 7.0.0-1024-azure"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Štěpán Granát",
+            "username": "stepan662",
+            "email": "granat.stepan@gmail.com"
+          },
+          "committer": {
+            "name": "Štěpán Granát",
+            "username": "stepan662",
+            "email": "granat.stepan@gmail.com"
+          },
+          "id": "ca9df0255647a6a3adfe1d766c7dd53aafc6fda3",
+          "message": "fix: error exact positions",
+          "timestamp": "2026-11-23T20:30:08Z",
+          "url": "https://github.com/genroc/genroc/commit/ca9df0255647a6a3adfe1d766c7dd53aafc6fda3"
+        },
+        "date": 1797670421535,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "spawn deep sqlite",
+            "value": 263,
+            "unit": "inst/s",
+            "extra": "Intel(R) Xeon(R) 6975P-C · 4 cores · 15GB · linux x64 7.0.0-1021-aws"
+          },
+          {
+            "name": "spawn deep postgres",
+            "value": 411,
+            "unit": "inst/s",
+            "extra": "Intel(R) Xeon(R) 6975P-C · 4 cores · 15GB · linux x64 7.0.0-1021-aws"
+          },
+          {
+            "name": "spawn drain_big sqlite",
+            "value": 323,
+            "unit": "inst/s",
+            "extra": "AMD EPYC 9V74 80-Core Processor · 4 cores · 16GB · linux x64 7.0.0-1024-azure"
+          },
+          {
+            "name": "spawn drain_big postgres",
+            "value": 250,
+            "unit": "inst/s",
+            "extra": "AMD EPYC 9V74 80-Core Processor · 4 cores · 16GB · linux x64 7.0.0-1024-azure"
+          },
+          {
+            "name": "spawn drain sqlite",
+            "value": 460,
+            "unit": "inst/s",
+            "extra": "AMD EPYC 9V74 80-Core Processor · 4 cores · 16GB · linux x64 7.0.0-1024-azure"
+          },
+          {
+            "name": "spawn drain postgres",
+            "value": 1413,
+            "unit": "inst/s",
+            "extra": "AMD EPYC 9V74 80-Core Processor · 4 cores · 16GB · linux x64 7.0.0-1024-azure"
+          },
+          {
+            "name": "spawn recursive sqlite",
+            "value": 202,
+            "unit": "inst/s",
+            "extra": "INTEL(R) XEON(R) PLATINUM 8573C · 4 cores · 16GB · linux x64 7.0.0-1024-azure"
+          },
+          {
+            "name": "spawn recursive postgres",
+            "value": 387,
+            "unit": "inst/s",
+            "extra": "INTEL(R) XEON(R) PLATINUM 8573C · 4 cores · 16GB · linux x64 7.0.0-1024-azure"
           }
         ]
       }
